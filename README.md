@@ -493,9 +493,3 @@ Vim support is powered by [@chemzqm/neovim](https://github.com/neoclide/neovim)
 - [plotly](https://github.com/plotly/plotly.js)
 - [sequence-diagrams](https://github.com/bramp/js-sequence-diagrams)
 - [socket.io](https://github.com/socketio/socket.io)
-
-### Buy Me A Coffee ☕️
-
-![btc](https://img.shields.io/keybase/btc/iamcco.svg?style=popout-square)
-
-![WeChat and AliPay](https://user-images.githubusercontent.com/5492542/42771079-962216b0-8958-11e8-81c0-520363ce1059.png)
