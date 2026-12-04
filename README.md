@@ -8,6 +8,9 @@
 
 Preview Markdown in your modern browser with synchronised scrolling and flexible configuration.
 
+### New features:
+- [Plotly.js](https://github.com/plotly/plotly.js)
+
 Main features:
 
 - Cross platform (MacOS/Linux/Windows)
@@ -16,7 +19,6 @@ Main features:
 - [KaTeX](https://github.com/Khan/KaTeX) for typesetting of math
 - [PlantUML](https://github.com/plantuml/plantuml)
 - [Mermaid](https://github.com/knsv/mermaid)
-- [Plotly.js](https://github.com/plotly/plotly.js)
 - [Chart.js](https://github.com/chartjs/Chart.js)
 - [js-sequence-diagrams](https://github.com/bramp/js-sequence-diagrams)
 - [Flowchart](https://github.com/adrai/flowchart.js)
