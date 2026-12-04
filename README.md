@@ -16,6 +16,7 @@ Main features:
 - [KaTeX](https://github.com/Khan/KaTeX) for typesetting of math
 - [PlantUML](https://github.com/plantuml/plantuml)
 - [Mermaid](https://github.com/knsv/mermaid)
+- [Plotly.js](https://github.com/plotly/plotly.js)
 - [Chart.js](https://github.com/chartjs/Chart.js)
 - [js-sequence-diagrams](https://github.com/bramp/js-sequence-diagrams)
 - [Flowchart](https://github.com/adrai/flowchart.js)
@@ -323,7 +324,20 @@ Or
         section example section
         activity :active, 01-02-2019, 03-08-2019
     ```
+plotly:
 
+    ``` plotly
+      {
+          "data": [
+            {
+              "type": "scatter2d",
+              "x": [1, 2, 3],
+              "y": [2, 3, 1],
+              "marker": {"size": 2}
+            }
+          ]
+        }
+    ```
 **js-sequence-diagrams:**
 
     ``` sequence-diagrams
@@ -476,6 +490,7 @@ Vim support is powered by [@chemzqm/neovim](https://github.com/neoclide/neovim)
 - [markdown-it-chart](https://github.com/tylingsoft/markdown-it-chart)
 - [mermaid](https://github.com/knsv/mermaid)
 - [opener](https://github.com/domenic/opener)
+- [plotly](https://github.com/plotly/plotly.js)
 - [sequence-diagrams](https://github.com/bramp/js-sequence-diagrams)
 - [socket.io](https://github.com/socketio/socket.io)
 
