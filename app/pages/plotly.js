@@ -1,7 +1,6 @@
 
 export const renderPlotly = () => {
   let list = document.querySelectorAll('div.plotly')
-  console.error("Rendering Plotly...")
   if (!list) {
     return
   }
